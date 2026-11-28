@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:30:12.574Z",
+  "savedAt": "2026-11-28T08:20:10.477Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "3668763e-9dfe-4ff8-b075-ac59edb47b7e",
+      "title": "US001 – Mobile Food Ordering",
+      "description": "As a Student, I want to order food through the mobile app, so that I can avoid waiting in long cafeteria queues.\n\nAcceptance Criteria:\n1. Students can browse the available menu and select food items.\n2. Students can submit orders through the app.\n3. The kitchen display system receives submitted orders.\n4. Students can view their order status.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "Requirement 4. Offline Kitchen Display System\n\n  Because the statement \"The kitchen display system needs to be able to work offline for at least 10 minutes\" does not specify which functions should remain available without an internet connection, we do not know exactly how the system should behave offline. For example, it is unclear whether the kitchen can still receive new orders, update order statuses, or mark items as Sold Out. ",
     "ambiguity2": "Requirement 5 - Push Notifications\n\n  Because the statement \"We want to send push notifications to students at 11:30 AM offering them a discount on the daily special\" does not specify how notifications should be targeted or managed, we do not know exactly how this feature should work. For example, it is unclear whether all students should receive notifications, whether students can opt out, or whether notifications should still be sent if the daily special is sold out. ",
