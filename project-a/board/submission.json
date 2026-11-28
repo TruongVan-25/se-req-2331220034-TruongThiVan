@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:03:09.587Z",
+  "groups": [
+    {
+      "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "a107553f-3f35-4943-b74f-85041bcdb368",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "- Requirement 1\n- Because the statement \"The system needs to stop them from even asking\" alone cannot give us any specific information on how this system behaves, we don't know exactly how many feature it has and what they are, maybe displaying prerequisite information, answering questions through chat or email. We know nothing about the feature of system if only reads this docs, so it is vague. ",
+    "ambiguity2": "Requirement 2: ",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
