@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:48:36.837Z",
+  "savedAt": "2026-11-28T08:04:50.766Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -67,14 +67,44 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": ""
+    },
+    {
+      "id": "19ceaca9-8f4f-4b63-b328-2c41225334ec",
+      "title": "Epic 1: Security",
+      "description": "Security: The system must ensure that students can only access their own academic schedules and prevent unauthorized access to other students' data.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "e3ba245a-0d48-458a-b3f4-d5928d0b9001",
+      "title": "Epic 2: Usability",
+      "description": "Usability: The system must provide a user-friendly interface that allows students to easily browse courses and arrange their schedules using drag-and-drop functionality.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "e5084be9-e453-4aad-965c-ecafe965b60b",
+      "title": "Epic 3: Auditability",
+      "description": "Auditability: The system must log every manual prerequisite override performed by an advisor to ensure traceability and auditing.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "High",
+      "owner": ""
     }
   ],
   "analysis": {
-    "ambiguity1": "Requirement 4. Offline Kitchen Display System\n\n  Because the statement \"The kitchen display system needs to be able to work offline for at least 10 minutes\" does not specify which functions should remain available without an internet connection, we do not know exactly how the system should behave offline. For example, it is unclear whether the kitchen can still receive new orders, update order statuses, or mark items as Sold Out. ",
-    "ambiguity2": "Requirement 5 - Push Notifications\n\n  Because the statement \"We want to send push notifications to students at 11:30 AM offering them a discount on the daily special\" does not specify how notifications should be targeted or managed, we do not know exactly how this feature should work. For example, it is unclear whether all students should receive notifications, whether students can opt out, or whether notifications should still be sent if the daily special is sold out. ",
-    "conflictSolution": "- Conflict: The Chef wants to mark an item as Sold Out instantly so students cannot order unavailable food. However, the IT Infrastructure Team requires the kitchen display system to operate offline for at least 10 minutes. Without an internet connection, Sold Out updates may not reach students' devices immediately.\n\n- Solution: The system should save Sold Out updates locally and synchronize them once the connection is restored. While offline, it should clearly indicate that availability information may not be up to date and prevent outdated information from being treated as confirmed.",
-    "nfr1": "Reliability: The kitchen display system must continue operating without an internet connection for at least 10 minutes and synchronize data automatically once the connection is restored.",
-    "nfr2": "Performance: The system should update order information and item availability in real time to minimize waiting times and prevent orders for Sold Out items.",
-    "nfr3": "Usability: The menu should provide an intuitive allergy filter that allows students to quickly hide items containing selected allergens."
+    "ambiguity1": "Requirement 1\n- Because the statement \"The system needs to stop them from even asking\" alone cannot give us any specific information on how this system behaves, we don't know exactly how many feature it has and what they are, maybe displaying prerequisite information, answering questions through chat or email. We know nothing about the feature of system if only reads this docs, so it is vague. \n",
+    "ambiguity2": "- Requirement 2\n- The statement \"I just want to drag and drop classes into a calendar to see if they fit\". The meaning of “fit” is unclear. It could refer to timetable overlaps, prerequisite eligibility, credit limits, or available seats. The notes also do not specify whether the calendar represents a weekly timetable or a multi-year study plan. These details must be clarified with students and academic advisors before implementation.\n",
+    "conflictSolution": " - Conflict: The registrar wants a live database which shows whether a class is full so that student don't put it into their roadmap but The Advising Head wants student to be able to plan 4 years ahead regardless of whether there is any slots in class or not.\n- Solution:  Distinguish between confirmed and tentative courses. For current and upcoming semesters, the system should check the live database and prevent students from adding courses that are full as confirmed courses. For future semesters, students should be allowed to add courses with unknown availability, but these courses must be marked as \"Tentative\" and display a warning that availability has not been confirmed. The system should update their status when new availability information becomes available.\n",
+    "nfr1": "Security: The system must ensure that students can only access their own academic schedules and prevent unauthorized access to other students' data.",
+    "nfr2": "Usability: The system must provide a user-friendly interface that allows students to easily browse courses and arrange their schedules using drag-and-drop functionality.",
+    "nfr3": "Auditability: The system must log every manual prerequisite override performed by an advisor to ensure traceability and auditing."
   }
 }
