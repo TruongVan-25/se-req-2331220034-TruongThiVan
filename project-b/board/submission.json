@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:09:09.970Z",
+  "savedAt": "2026-11-28T07:11:58.126Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -22,8 +22,8 @@
     "ambiguity1": "- Requirement 2: \n  Because the statement \"The app should suggest Safe Exchange Zones (like the library lobby) for all physical meetups\" does not specify how the system selects or manages these locations, we do not know exactly how this feature should work. For example, it is unclear whether the system automatically recommends the nearest safe zone, allows users to choose from a predefined list. It is also unclear what happens if a suggested location is unavailable. Therefore, developers do not have enough information to implement this feature correctly.",
     "ambiguity2": "- Requirement 3\n  Because the statement \"I want to be able to auction items, not just set a fixed price\" does not provide any specific rules about how the auction process works, we do not know exactly how this feature should behave. For example, we do not know whether auctions have a fixed starting and ending time, whether sellers can set a minimum starting price, whether buyers can increase their bids freely, or how the winner is determined when the auction ends. Without these details, developers cannot determine the expected auction workflow, so the requirement is vague.",
     "conflictSolution": "- Conflict: The University Legal Team prohibits the app from processing payments, requiring students to pay via Venmo or cash. However, the Student Union President wants to collect a 2% transaction fee to fund club activities.\n\n- Solution: The app should not process payments but can record transaction prices and calculate the 2% fee. The Student Union can collect the fee separately through a university-approved process outside the app.",
-    "nfr1": "Security: \nThe system must ensure that students can only access their own academic schedules and prevent unauthorized access to other students' data.",
-    "nfr2": "Usability:\nThe system must provide a user-friendly interface that allows students to easily browse courses and arrange their schedules using drag-and-drop functionality.",
-    "nfr3": "Auditability:\nThe system must log every manual prerequisite override performed by an advisor to ensure traceability and auditing."
+    "nfr1": "Security: The system must restrict account registration to students with valid university .edu email addresses to prevent unauthorized users from accessing the marketplace.",
+    "nfr2": "Usability: The system should provide an easy-to-use barcode scanning feature to help students create item listings with minimal manual data entry.",
+    "nfr3": "Safety: The system must require users to select an approved Safe Exchange Zone before allowing them to chat about physical transactions."
   }
 }
