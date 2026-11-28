@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:43:02.239Z",
+  "savedAt": "2026-11-28T07:44:25.716Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -23,9 +23,19 @@
       "title": "US001 - Course Prerequisite Validation",
       "description": "As a Student, I want the system to check my completed prerequisites before adding a course, so that I can avoid selecting courses I am not eligible to take.\n\nAcceptance Criteria:\n1. The system checks completed courses when a student selects a course.\n2. Students can add a course if all prerequisites are satisfied.\n3. The system blocks the course if prerequisites are missing and displays which ones are required.",
       "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
-      "status": "todo",
+      "status": "progress",
       "type": "User Story",
       "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "7b3164da-195f-4e57-8c66-61a99b386aa9",
+      "title": "US002 – Drag-and-Drop Course Scheduling",
+      "description": "As a Student, I want to drag and drop courses into my academic calendar, so that I can organize my semester schedule and identify timetable conflicts easily.\n\nAcceptance Criteria:\n1. Students can drag courses from the catalog into the calendar.\n2. Each course displays its day and start/end times.\n3. The system warns students when two courses overlap.\n4. Students can move or remove scheduled courses.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": ""
     }
   ],
