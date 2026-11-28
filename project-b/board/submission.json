@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:11:44.209Z",
+  "savedAt": "2026-11-28T08:12:36.756Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -32,6 +32,16 @@
       "id": "599bac4e-b183-42a1-9d3e-8e105c67f4da",
       "title": "US002 – Safe Exchange Zone Selection",
       "description": "As a Student, I want to select an approved Safe Exchange Zone before chatting about a physical transaction, so that I can arrange meetups in safer public locations.\n\nAcceptance Criteria:\n1. The system displays a list of approved Safe Exchange Zones.\n2. Students must select a zone before starting a transaction chat.\n3. The system does not allow chat to proceed without a selected zone.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "63268169-7766-4afd-a1bf-b708c43ac1e9",
+      "title": "US003 – Barcode-Based Item Listing",
+      "description": "As a Student, I want to scan a textbook barcode when creating a listing, so that I can enter item information with less manual effort.\n\nAcceptance Criteria:\n1. Students can scan a textbook barcode when creating a listing.\n2. The system retrieves matching item information when available.\n3. Students can review and edit the information before publishing.\n4. The system allows manual entry if no matching information is found.",
       "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
       "status": "todo",
       "type": "User Story",
