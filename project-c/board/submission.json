@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:23:30.492Z",
+  "savedAt": "2026-11-28T08:24:22.847Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -65,6 +65,36 @@
       "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "a02010d8-124e-49a5-a33f-d3d4ec8fd941",
+      "title": "NFR Epic 1: Reliability",
+      "description": "Reliability: The kitchen display system must continue operating without an internet connection for at least 10 minutes and synchronize data automatically once the connection is restored.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b92cca60-1e6f-4ad3-83b6-f6650ed6d0a0",
+      "title": "NFR Epic 2: Performance",
+      "description": "Performance: The system should update order information and item availability in real time to minimize waiting times and prevent orders for Sold Out items.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "24f87c4e-9c7e-4ead-9925-ff8be071ffab",
+      "title": "NFR Epic 3: Usability",
+      "description": "Usability: The menu should provide an intuitive allergy filter that allows students to quickly hide items containing selected allergens.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
