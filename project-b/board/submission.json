@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:14:08.243Z",
+  "savedAt": "2026-11-28T08:14:56.929Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -52,6 +52,16 @@
       "id": "5b154f20-3292-4b38-a1eb-8b2540ff78ad",
       "title": "US004 – Item Auction",
       "description": "As a Student, I want to list an item for auction instead of using only a fixed price, so that interested buyers can place competing bids.\n\nAcceptance Criteria:\n1. Sellers can choose auction or fixed-price listing.\n2. Sellers can set a starting price and auction end time.\n3. Buyers can place bids higher than the current highest bid.\n4. The highest valid bid wins when the auction ends.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "151a3a14-4d25-4e33-903b-71269a0f6ef8",
+      "title": "US005 – Transaction Fee Management",
+      "description": "As a Student Union Administrator, I want the system to calculate a 2% transaction fee based on the agreed item price, so that the Student Union can track fees without the app processing payments.\n\nAcceptance Criteria:\n1. The system calculates 2% of the recorded transaction price.\n2. The fee amount is displayed separately from the item price.\n3. The system records the calculated fee for administrative review.\n4. The app does not process or hold payments.",
       "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
       "status": "todo",
       "type": "User Story",
