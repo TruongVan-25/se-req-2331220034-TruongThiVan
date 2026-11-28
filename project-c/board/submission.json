@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:20:10.477Z",
+  "savedAt": "2026-11-28T08:21:04.522Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -22,6 +22,16 @@
       "id": "3668763e-9dfe-4ff8-b075-ac59edb47b7e",
       "title": "US001 – Mobile Food Ordering",
       "description": "As a Student, I want to order food through the mobile app, so that I can avoid waiting in long cafeteria queues.\n\nAcceptance Criteria:\n1. Students can browse the available menu and select food items.\n2. Students can submit orders through the app.\n3. The kitchen display system receives submitted orders.\n4. Students can view their order status.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "3edebb58-e64a-4241-a79c-6c3de4a09e6e",
+      "title": "US002 – Sold Out Item Management",
+      "description": "As a Chef, I want to mark unavailable menu items as Sold Out, so that students cannot order food that is no longer available.\n\nAcceptance Criteria:\n1. Chefs can mark menu items as Sold Out.\n2. Sold Out items cannot be added to new orders.\n3. The updated availability is displayed on the student menu.\n4. Items become available again when authorized staff update their status.",
       "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
       "status": "todo",
       "type": "User Story",
