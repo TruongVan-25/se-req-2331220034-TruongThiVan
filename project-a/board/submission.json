@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:46:01.696Z",
+  "savedAt": "2026-11-28T07:47:48.288Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -46,6 +46,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "d12a9d0e-898f-4ed6-aad3-90509659b848",
+      "title": "US004 – Future Academic Roadmap",
+      "description": "As a Student, I want to plan courses for future semesters even when their availability is unknown, so that I can prepare a long-term study plan toward graduation.\n\nAcceptance Criteria:\n1. Students can add courses to future semesters.\n2. Courses with unknown availability are marked as \"Tentative\".\n3. The system warns that tentative courses are not guaranteed.\n4. Full courses cannot be added as confirmed courses for current semesters.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
       "owner": ""
     }
   ],
