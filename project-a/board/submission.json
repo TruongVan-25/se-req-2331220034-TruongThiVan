@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:47:48.288Z",
+  "savedAt": "2026-11-28T07:48:36.837Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -56,6 +56,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "569aa5a4-7df4-4521-9a9a-6bbf7503c9cb",
+      "title": "US005 – Prerequisite Override",
+      "description": "As an Academic Advisor, I want to override prerequisite restrictions for students with special permission, so that I can handle exceptional academic circumstances.\n\nAcceptance Criteria:\n1. Only authorized advisors can override prerequisites.\n2. Advisors can select the student and course to override.\n3. The system records the advisor ID, student ID, course ID, timestamp, and reason.\n4. Authorized staff can review override records for auditing.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": ""
     }
   ],
