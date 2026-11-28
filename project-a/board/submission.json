@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:44:25.716Z",
+  "savedAt": "2026-11-28T07:46:01.696Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -32,6 +32,16 @@
       "id": "7b3164da-195f-4e57-8c66-61a99b386aa9",
       "title": "US002 – Drag-and-Drop Course Scheduling",
       "description": "As a Student, I want to drag and drop courses into my academic calendar, so that I can organize my semester schedule and identify timetable conflicts easily.\n\nAcceptance Criteria:\n1. Students can drag courses from the catalog into the calendar.\n2. Each course displays its day and start/end times.\n3. The system warns students when two courses overlap.\n4. Students can move or remove scheduled courses.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b8576ab7-b1df-4818-bde4-55ef28030c0c",
+      "title": "US003 – Early Morning Class Warning",
+      "description": "As a Student, I want to receive a warning when selecting courses starting at 8:00 AM or earlier, so that I can consider early class times when planning my schedule.\n\nAcceptance Criteria:\n1. The system displays a warning when a course starts at or before 8:00 AM.\n2. The warning identifies the course and its starting time.\n3. Students can acknowledge the warning and continue.\n4. Courses starting after 8:00 AM do not trigger the warning.",
       "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
       "status": "todo",
       "type": "User Story",
