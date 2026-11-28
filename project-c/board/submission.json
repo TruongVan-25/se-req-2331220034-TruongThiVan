@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:21:04.522Z",
+  "savedAt": "2026-11-28T08:21:39.298Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -36,6 +36,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "bfd77c1a-5640-40cf-89ae-8ec9797d740b",
+      "title": "US003 – Allergy Menu Filter",
+      "description": "As a Student with food allergies, I want to filter menu items by allergens, so that I can easily identify food options that meet my dietary needs.\n\nAcceptance Criteria:\n1. Students can select allergens to exclude.\n2. Items containing selected allergens are hidden from the menu.\n3. The filter applies to the entire menu.\n4. Students can clear the filter to view all items again.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": ""
     }
   ],
