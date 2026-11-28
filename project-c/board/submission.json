@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:28:24.191Z",
+  "savedAt": "2026-11-28T07:30:12.574Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -22,8 +22,8 @@
     "ambiguity1": "Requirement 4. Offline Kitchen Display System\n\n  Because the statement \"The kitchen display system needs to be able to work offline for at least 10 minutes\" does not specify which functions should remain available without an internet connection, we do not know exactly how the system should behave offline. For example, it is unclear whether the kitchen can still receive new orders, update order statuses, or mark items as Sold Out. ",
     "ambiguity2": "Requirement 5 - Push Notifications\n\n  Because the statement \"We want to send push notifications to students at 11:30 AM offering them a discount on the daily special\" does not specify how notifications should be targeted or managed, we do not know exactly how this feature should work. For example, it is unclear whether all students should receive notifications, whether students can opt out, or whether notifications should still be sent if the daily special is sold out. ",
     "conflictSolution": "- Conflict: The Chef wants to mark an item as Sold Out instantly so students cannot order unavailable food. However, the IT Infrastructure Team requires the kitchen display system to operate offline for at least 10 minutes. Without an internet connection, Sold Out updates may not reach students' devices immediately.\n\n- Solution: The system should save Sold Out updates locally and synchronize them once the connection is restored. While offline, it should clearly indicate that availability information may not be up to date and prevent outdated information from being treated as confirmed.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Reliability: The kitchen display system must continue operating without an internet connection for at least 10 minutes and synchronize data automatically once the connection is restored.",
+    "nfr2": "Performance: The system should update order information and item availability in real time to minimize waiting times and prevent orders for Sold Out items.",
+    "nfr3": "Usability: The menu should provide an intuitive allergy filter that allows students to quickly hide items containing selected allergens."
   }
 }
