@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:22:29.695Z",
+  "savedAt": "2026-11-28T08:23:30.492Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -56,6 +56,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "b6fd1dc7-2c6b-46a2-be0b-a8caa9e3779e",
+      "title": "US005 – Daily Special Notifications",
+      "description": "As a Student, I want to receive notifications about the daily special at 11:30 AM, so that I can learn about available discounts before ordering lunch.\n\nAcceptance Criteria:\n1. The system sends daily special notifications at 11:30 AM.\n2. Notifications include the daily special and its discount.\n3. Students can opt out of promotional notifications.\n4. Sold Out specials are not promoted as available.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": ""
     }
   ],
