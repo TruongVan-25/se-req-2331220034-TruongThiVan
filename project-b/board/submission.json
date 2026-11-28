@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:45:51.127Z",
+  "savedAt": "2026-11-28T06:48:37.810Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "- Requirement 2: \n  Because the statement \"The app should suggest Safe Exchange Zones (like the library lobby) for all physical meetups\" does not specify how the system selects or manages these locations, we do not know exactly how this feature should work. For example, it is unclear whether the system automatically recommends the nearest safe zone, allows users to choose from a predefined list. It is also unclear what happens if a suggested location is unavailable. Therefore, developers do not have enough information to implement this feature correctly.",
-    "ambiguity2": "",
+    "ambiguity2": "- Requirement 3\n  Because the statement \"I want to be able to auction items, not just set a fixed price\" does not provide any specific rules about how the auction process works, we do not know exactly how this feature should behave. For example, we do not know whether auctions have a fixed starting and ending time, whether sellers can set a minimum starting price, whether buyers can increase their bids freely, or how the winner is determined when the auction ends. Without these details, developers cannot determine the expected auction workflow, so the requirement is vague.",
     "conflictSolution": "- Conflict: The registrar wants a live database which shows whether a class is full so that student don't put it into their roadmap but The Advising Head wants student to be able to plan 4 years ahead regardless of whether there is any slots in class or not.\n\n- Solution:  Distinguish between confirmed and tentative courses. For current and upcoming semesters, the system should check the live database and prevent students from adding courses that are full as confirmed courses. For future semesters, students should be allowed to add courses with unknown availability, but these courses must be marked as \"Tentative\" and display a warning that availability has not been confirmed. The system should update their status when new availability information becomes available.",
     "nfr1": "Security: \nThe system must ensure that students can only access their own academic schedules and prevent unauthorized access to other students' data.",
     "nfr2": "Usability:\nThe system must provide a user-friendly interface that allows students to easily browse courses and arrange their schedules using drag-and-drop functionality.",
