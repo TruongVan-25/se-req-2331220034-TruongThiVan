@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:21:39.298Z",
+  "savedAt": "2026-11-28T08:22:29.695Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -46,6 +46,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "f7058635-41f6-4c34-ba87-d3bbd2544b1c",
+      "title": "US004 – Kitchen Display Offline Operation",
+      "description": "As a Kitchen Staff member, I want the kitchen display system to continue operating during internet outages, so that kitchen operations are not interrupted.\n\nAcceptance Criteria:\n1. The display system continues operating offline for at least 10 minutes.\n2. The system does not crash during the outage.\n3. Locally stored data is synchronized when the connection returns.\n4. The system indicates when it is offline.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
       "owner": ""
     }
   ],
