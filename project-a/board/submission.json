@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:07:43.733Z",
+  "savedAt": "2026-11-28T06:21:40.559Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "- Requirement 1\n- Because the statement \"The system needs to stop them from even asking\" alone cannot give us any specific information on how this system behaves, we don't know exactly how many feature it has and what they are, maybe displaying prerequisite information, answering questions through chat or email. We know nothing about the feature of system if only reads this docs, so it is vague. ",
     "ambiguity2": "- Requirement 2\n- The statement \"I just want to drag and drop classes into a calendar to see if they fit\". The meaning of “fit” is unclear. It could refer to timetable overlaps, prerequisite eligibility, credit limits, or available seats. The notes also do not specify whether the calendar represents a weekly timetable or a multi-year study plan. These details must be clarified with students and academic advisors before implementation.",
-    "conflictSolution": "",
+    "conflictSolution": "- Conflict: The registrar wants a live database which shows whether a class is full so that student don't put it into their roadmap but The Advising Head wants student to be able to plan 4 years ahead regardless of whether there is any slots in class or not.\n\n- Solution:  Distinguish between confirmed and tentative courses. For current and upcoming semesters, the system should check the live database and prevent students from adding courses that are full as confirmed courses. For future semesters, students should be allowed to add courses with unknown availability, but these courses must be marked as \"Tentative\" and display a warning that availability has not been confirmed. The system should update their status when new availability information becomes available.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
