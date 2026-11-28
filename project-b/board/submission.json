@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:12:36.756Z",
+  "savedAt": "2026-11-28T08:14:08.243Z",
   "groups": [
     {
       "id": "0486db5f-ce79-4a16-b852-9c26dbe0e296",
@@ -42,6 +42,16 @@
       "id": "63268169-7766-4afd-a1bf-b708c43ac1e9",
       "title": "US003 – Barcode-Based Item Listing",
       "description": "As a Student, I want to scan a textbook barcode when creating a listing, so that I can enter item information with less manual effort.\n\nAcceptance Criteria:\n1. Students can scan a textbook barcode when creating a listing.\n2. The system retrieves matching item information when available.\n3. Students can review and edit the information before publishing.\n4. The system allows manual entry if no matching information is found.",
+      "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "5b154f20-3292-4b38-a1eb-8b2540ff78ad",
+      "title": "US004 – Item Auction",
+      "description": "As a Student, I want to list an item for auction instead of using only a fixed price, so that interested buyers can place competing bids.\n\nAcceptance Criteria:\n1. Sellers can choose auction or fixed-price listing.\n2. Sellers can set a starting price and auction end time.\n3. Buyers can place bids higher than the current highest bid.\n4. The highest valid bid wins when the auction ends.",
       "groupId": "8673aa82-e170-49f9-898d-9acab7d72c49",
       "status": "todo",
       "type": "User Story",
